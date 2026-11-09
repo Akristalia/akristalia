@@ -470,14 +470,16 @@ section {
   aspect-ratio: 1 / 1;
 }
 
-.gallery-grid img {
+.gallery-grid img,
+.gallery-grid video {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.35s ease;
 }
 
-.gallery-grid figure:hover img {
+.gallery-grid figure:hover img,
+.gallery-grid figure:hover video {
   transform: scale(1.06);
 }
 
