@@ -51,6 +51,22 @@ a {
   padding: 0 24px;
 }
 
+/* Promo bar */
+.promo-bar {
+  background: linear-gradient(120deg, var(--dorado), #e0b93f);
+  color: var(--azul-oscuro);
+  text-align: center;
+  padding: 11px 16px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: 0.01em;
+}
+
+.promo-bar a {
+  color: var(--azul-oscuro);
+  text-decoration: underline;
+}
+
 /* Header */
 .site-header {
   position: sticky;
@@ -153,6 +169,13 @@ a {
   border-radius: 999px;
   font-size: 0.85rem;
   color: #eef3fb;
+}
+
+.badge--promo {
+  background: var(--dorado);
+  border-color: var(--dorado);
+  color: var(--azul-oscuro);
+  font-weight: 700;
 }
 
 .btn-whatsapp {
